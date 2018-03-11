@@ -8,7 +8,7 @@
 ### Duration and Time Commitment
 * Attend meetings every fortnight on Sunday at 6:30pm AEST, allocate minimum 1 hour of time to meeting, expected absences/tardiness preferred minimum 3 days notice to allow for rescheduling. Unexpected absences/tardiness to meetings must be notified ASAP.
 
-Members
+### Members
 * Loic Nyssen
 * Joshua Beemster
 * Jasim Schluter
