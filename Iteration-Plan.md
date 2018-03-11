@@ -15,8 +15,8 @@ Evaluation: This objective will be completed when all work items below have been
 
 | **Work Item**| **Evaluation**|
 | --- |--- |
-|1.1. Individual Resume ||
-|1.2. Project Proposal||
+|1.1. Individual Resume 
+|1.2. Project Proposal
 |1.3. Team Charter
 |1.4. Push Communications
 |1.5. Version control
@@ -26,8 +26,8 @@ Evaluation: This objective will be completed when all work items below have been
 
 | **Work Item ID**| **Name**| **Outcome**| **State**| **Assigned to (name)**| **Estimated Hours**| **Hours worked**| **Estimate of hours remaining**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|1.1. Individual Resume ||
-|1.2. Project Proposal||
+|1.1. Individual Resume 
+|1.2. Project Proposal
 |1.3. Team Charter
 |1.4. Push Communications
 |1.5. Version control
@@ -42,4 +42,8 @@ Were work items assessed in iteration, did they meet evaluation criteria?
 
 | **Assessable Work Item**| **Addressed**| **Met Evaluation Criteria**| **Notes**|
 | --- | --- | --- | --- |
-|||||
+|1.1. Individual Resume 
+|1.2. Project Proposal
+|1.3. Team Charter
+|1.4. Push Communications
+|1.5. Version control
