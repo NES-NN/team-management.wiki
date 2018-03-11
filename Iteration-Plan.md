@@ -15,9 +15,16 @@ Evaluation: This objective will be completed when all work items below have been
 
 | **Work Item**| **Evaluation**|
 | --- |--- |
-|1.1. Hold Team Meeting|This work item will be completed when a team meeting has been held and it’s minutes have been published to the Team Wiki.|
-|1.2. Establish Team Charter|This work item will be completed when a Team Charter has been completed which includes:
-Expectations each team member
-Expectations for quality of work
-Resources we plan to use
-The Team Charter must be published to the Team Wiki.|
+|1.1. Establish Major Project Theme ||
+|1.2. Establish Team Members||
+|1.3. Establish Version Control||
+|1.4. Established Push Communication Medium||
+|1.5. Established Documentation Management||
+|1.6. Inception-level Research on Prior Art||
+
+### Work Item Assignments
+
+| **Work Item ID**| **Name**| **Outcome**| **State**| **Assigned to (name)**| **Estimated Hours**| **Hours worked**| **Estimate of hours remaining**|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+||||||||
+
