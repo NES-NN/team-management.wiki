@@ -37,4 +37,9 @@ Evaluation: This objective will be completed when all work items below have been
 | --- | --- | --- |
 ||||
 
+### Work Items:
+Were work items assessed in iteration, did they meet evaluation criteria?
 
+| **Assessable Work Item**| **Addressed**| **Met Evaluation Criteria**| **Notes**|
+| --- | --- | --- | --- |
+|||||
