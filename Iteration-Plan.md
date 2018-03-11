@@ -17,10 +17,10 @@ Evaluation: This objective will be completed when all work items below have been
 | --- |--- |
 |1.1. Individual Resume ||
 |1.2. Project Proposal||
-|1.3. Establish Version Control||
-|1.4. Established Push Communication Medium||
-|1.5. Established Documentation Management||
-|1.6. Inception-level Research on Prior Art||
+|1.3. Team Charter
+|1.4. Push Communications
+|1.5. Version control
+
 
 ### Work Item Assignments
 
