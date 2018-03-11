@@ -15,8 +15,8 @@ Evaluation: This objective will be completed when all work items below have been
 
 | **Work Item**| **Evaluation**|
 | --- |--- |
-|1.1. Establish Major Project Theme ||
-|1.2. Establish Team Members||
+|1.1. Individual Resume ||
+|1.2. Project Proposal||
 |1.3. Establish Version Control||
 |1.4. Established Push Communication Medium||
 |1.5. Established Documentation Management||
