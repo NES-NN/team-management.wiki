@@ -5,7 +5,7 @@
 * To complete ITC303 & ITC306 with the goal of a HD mark
 * To create and train a Neural Network project.
 
-Duration and Time Commitment
+### Duration and Time Commitment
 * Attend meetings every fortnight on Sunday at 6:30pm AEST, allocate minimum 1 hour of time to meeting, expected absences/tardiness preferred minimum 3 days notice to allow for rescheduling. Unexpected absences/tardiness to meetings must be notified ASAP.
 
 Members
