@@ -1,12 +1,12 @@
 # Software development Project  NES-NN
 
-Project Plan
+## Project Plan
 
-1 Introduction
+### 1 Introduction
 
 The NES-NN project is designed as a two part project to put all of our skill and teamwork abilities to the test.  This project focuses on Neural Networks and sets us up to challenge ourselves to build a Neural Network and integrate it into a Nintendo Entertainment System Classic Edition Emulator.  This project will allow us to use that AI as a second player in Super Mario Bros.
 
-2 Project organization
+### 2 Project organization
 
 The team is made up of three members:  Loic Nyssen, Joshua Beemster, Jasim Schluter.
 
@@ -16,17 +16,15 @@ We are documenting work on GitHub as well as on CSU Interact.  Communication wil
 
 The GitHub repository can be found at [https://github.com/orgs/NES-NN/](https://github.com/orgs/NES-NN/).
 
-The main project wiki page (home) can be found at:
+The main project wiki page (home) can be found at: [https://interact2.csu.edu.au/webapps/Bb-wiki-BBLEARN/wikiView?course\_id=\_33735\_1&amp;group\_id=\_36295\_1](https://interact2.csu.edu.au/webapps/Bb-wiki-BBLEARN/wikiView?course_id=_33735_1&amp;group_id=_36295_1)
 
-[https://interact2.csu.edu.au/webapps/Bb-wiki-BBLEARN/wikiView?course\_id=\_33735\_1&amp;group\_id=\_36295\_1](https://interact2.csu.edu.au/webapps/Bb-wiki-BBLEARN/wikiView?course_id=_33735_1&amp;group_id=_36295_1)
-
-3 Project practices and measurements
+### 3 Project practices and measurements
 
 We will be following the Unified Process of iterative development.  We will be planning the work into 2 week sprints. Starting the sprints with a planning meeting and ending with a review meeting.
 
 We will be running continuous integration tests via AppVeyor integration with GitHub.
 
-4 Deployment
+### 4 Deployment
 
 All members of the team will have an identical Virtual Machine installed on their hosts for development purposes - avoiding the &quot;but it works for me&quot; discussion.
 
@@ -39,7 +37,7 @@ For production and demoing purposes we will be provisioning an online Windows Se
 3. Pushing assets to production windows server
 4. Launching application via PowerShell script
 
-5 Project milestones and objectives
+### 5 Project milestones and objectives
 
 | **Subject** | **Phase** | **Iteration** | **Dates** | **Primary objectives** (risks and use case scenarios) |
 | --- | --- | --- | --- | --- |
