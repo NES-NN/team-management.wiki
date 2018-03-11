@@ -48,10 +48,11 @@ For production and demoing purposes we will be provisioning an online Windows Se
 | E-2 | 24/4 – 7/05 | Mitigate 2nd Highest Priority Risk(s)Implement 2nd Highest Priority Architectural Element(s) to Support CCRD Use CaseComplete Development and Integration Testing for 2nd Highest Priority Architectural Element(s) |
 | E-3 | 8/05 – 21/05 | Mitigate 3rd Highest Priority Risk(s)Implement 3rd Highest Priority Architectural Element(s) to Support CCRD Use CaseComplete Development and Integration Testing for 3rd Highest Priority Architectural Element(s)Deploy Executable Architecture in Trial EnvironmentComplete Internal User Acceptance Testing for CCRD Use Case in Trial Environment |
 | E-4 | 22/05 – 4/06 | ContingencyDeliver Life Cycle Architecture Milestone (LCAM)Complete Elaboration Phase Project Assessment |
-| Mid-year Semester Break |
 
-| Mid-year Semester Break |
-| --- |
+#### Mid-year Semester Break
+
+| **Subject** | **Phase** | **Iteration** | **Dates** | **Primary objectives** (risks and use case scenarios) |
+| --- | --- | --- | --- | --- |
 | ITC309 – Software Development Project 2 | Construction Phase | C-1 | 10/07 – 23/07 | Implement 2nd Highest Priority Use Case(s)Complete Development and Integration Testing for 2nd Highest Priority Use Case(s)Complete Internal User Acceptance Testing for 2nd Highest Priority Use Case(s) |
 | C-2 | 24/07 – 6/08 | Implement 3rd Highest Priority Use Case(s)Complete Development and Integration Testing for 3rd Highest Priority Use Case(s)Complete Internal User Acceptance Testing for 3rd Highest Priority Use Case(s) |
 | C-3 | 7/0 – 20/08 | Implement 4th Highest Priority Use Case(s)Complete Development and Integration Testing for 4th Highest Priority Use Case(s)Complete Internal User Acceptance Testing for 4th Highest Priority Use Case(s) |
