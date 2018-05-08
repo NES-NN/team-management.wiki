@@ -7,3 +7,5 @@
 | Difficulty in creating a pluggable interface for many neural networks within one codebase. | We are building a general interface for passing training input from emulator to network and from network to controllers. | 2,3 ||
 | Implementation of Accord.NET framework could be very difficult and much lower level than SharpNEAT | Investigating and attempting implementation of the framework | 4,5 | Requires a lot of work to implement - ongoing issue due to time constraints |
 | Different levels of abstraction of the output require different mapping to the game output (direct control vs. path following vs. strategy selection). ||||
+| UI development is difficult to get right and usability of the project is heavily dependant on this piece - as a small team it is not a simple undertaking ||||
+|||||
